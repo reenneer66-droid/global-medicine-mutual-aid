@@ -1,0 +1,59 @@
+GLOBAL MEDICINE MUTUAL AID | NONCOMMERCIAL REVIEW TERMS 1.0
+Source available for public-interest review. Not an open-source license.
+
+1. Limited permission
+To the extent the relevant rights holders control rights in the original project
+code, designs, illustrations, documentation and translations in this release,
+they grant a nonexclusive, royalty-free permission to inspect, download, run
+locally, test with fictional data, translate and modify the material solely for
+noncommercial evaluation, education, accessibility work and contributions to
+this project. Individuals and organizations may participate on these terms.
+Sharing for those purposes is permitted without charge only with these terms,
+all third-party notices, an indication of modifications and a clear statement
+that a modified version is unofficial. Do not impose broader permissions on
+the covered material or remove its noncommercial and demo notices.
+
+2. No commercial grant
+No permission is granted to sell, rent, sublicense for payment, rebrand for
+commercial distribution, operate as a paid or advertising-supported service,
+monetize personal data or leads, collect referral revenue, procurement margins,
+rebates or a percentage of contributions, offer preferential access for payment,
+or otherwise exploit the covered material for commercial advantage or private
+profit, directly or through an intermediary. A nonprofit label is not an
+exception. Unpaid evaluation by a potential technology host is permitted.
+
+3. No operational or fundraising authority
+This release authorizes no live enrollment, collection of personal or medical
+information, petition signatures, donations, wallet transfers, procurement,
+dispensing or operation for real beneficiaries. No right is granted to claim
+affiliation or endorsement, or to use the project name or mark to solicit funds.
+Accurate identification of the source is permitted. Live operations require
+separate written authorization from the appropriate rights holders, responsible
+local partners and all necessary approvals. Possessing a fork is not authority.
+
+4. Scope and limits
+Third-party material is governed by its own terms; see NOTICES.md. Nothing here
+restricts independent ideas, facts, public-domain material, mandatory rights,
+applicable exceptions, or rights separately granted under a hosting service's
+terms, including GitHub's service-specific viewing and forking rights. No rights
+are asserted where none exist. All rights not granted are reserved. Permission
+under these terms ends upon breach. This prototype is provided as is, without
+warranty to the extent allowed by law. It is not a medical or financial service.
+The project name identifies the initiative, not a claim of incorporation or
+registered charity status.
+
+全球药品互助平台 | 非商业评审使用条款 1.0（中文说明，英文条款为准）
+
+仅在相关权利人依法有权许可的范围内，允许个人和机构免费查阅、下载、本地运行、
+用虚拟数据测试、翻译及修改本版原创材料，用于非商业评审、教育、无障碍改进和
+向本项目贡献。上述范围内的免费分享须保留条款、第三方声明和演示警示，标明修改，
+并将修改版明确标为非官方版本。源码可查阅，不是允许商业使用的开放源代码许可。
+
+不授予转售、收费托管、换牌经营、广告变现、销售数据或线索、导流分成、药品差价、
+回扣、捐赠抽成、付费优先权或其他直接和间接营利权。以非营利机构名义运营不构成例外。
+本版未授权任何人面向真实患者开展登记、联署、募款、收取加密货币、采购或交付，
+也未授权冒用项目名称和标志。真实运营需另行书面授权、责任主体与当地必要批准。
+
+第三方素材遵循原条款。不限制独立想法、事实、公有领域内容、法定例外或托管平台
+条款已授予的权利。未授予的权利保留。违反条件时本许可终止。原型按现状提供，
+不提供医疗或金融服务。项目名并不表示已成立法人或已取得慈善资格。
